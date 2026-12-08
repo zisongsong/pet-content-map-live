@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>团团来复查｜即梦画布实做</title><style>
+:root{font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#253630;background:#f3f5f1;color-scheme:light}
+*{box-sizing:border-box}body{margin:0}main{width:min(calc(100% - 36px),1030px);margin:32px auto 50px}header{padding-bottom:18px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.12;letter-spacing:-.045em;margin:15px 0 8px}h2{font-size:23px;margin:0 0 13px}h3{font-size:20px;margin:2px 0 9px}
+p{margin:0 0 12px}.lead{color:#516459}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}a{color:#236249;text-underline-offset:4px}
+button,.primary{display:inline-block;background:#245d47;color:white;border:1px solid #245d47;padding:6px 11px;border-radius:7px;font:inherit;font-weight:650;cursor:pointer;text-decoration:none}
+button:hover,.primary:hover{background:#1c4e3a}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #429571;outline-offset:3px}
+.panel,.shot{background:white;border:1px solid #dce4db;border-radius:13px;padding:20px;margin-bottom:15px}
+.panel ul,.panel ol{padding-left:1.35em;margin:0}.panel li+li{margin-top:7px}
+section{margin-top:25px;scroll-margin-top:14px}
+nav a{font-size:14px}.shot{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr);gap:20px;align-items:start}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:7px;object-fit:cover}
+figcaption,.time,.note,.source{color:#5b6c61;font-size:14px}figcaption{margin-top:5px}.time{margin-bottom:2px}.lines{padding:0;margin:0 0 11px;list-style:none}
+.lines li+li{margin-top:2px}.lines strong{color:#265a43}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14px;line-height:1.6;background:#f1f5ef;padding:12px;border-radius:7px}
+summary{cursor:pointer;color:#236249}details{margin-bottom:10px}.copy-fallback{position:fixed;left:-9999px;top:0;opacity:0}
+@media(max-width:640px){main{margin-top:18px}.shot{grid-template-columns:minmax(0,1fr);gap:12px}.shot img{max-width:210px}.panel,.shot{padding:14px}}
+</style></head>
+<body><main>
+<header>
+  <a href="fd9b56b9b43bf2.html">← 回原片拆解与工作台对话</a>
+  <h1>团团来复查</h1>
+  <p class="lead">宠物情景短剧 · 初剪约 59 秒 · 6 段</p>
+  <p>团团在宠物医院上班。它带着复查单回医院，想看完就回家。前台听见电话响，先请它帮忙接一次。</p>
+  <nav class="actions" aria-label="页面目录"><a href="#script">完整剧本</a><a href="#beats">原片结构怎么用</a><a href="#shots">逐段首帧和提示词</a><a href="#canvas">放进即梦画布</a></nav>
+</header>
+<section class="panel" id="script">
+  <h2>完整剧本</h2>
+  <div class="actions"><button type="button" data-copy="full-script" aria-controls="full-script">复制完整剧本</button></div>
+  <details><summary>在这里通读</summary><pre id="full-script"># 团团来复查
+
+竖屏宠物情景短剧 · 初剪约 59 秒
+
+团团在宠物医院上班。它带着复查单回医院，想看完就回家。前台听见电话响，先请它帮忙接一次。
+
+## 00:00 至 00:09 · 人到了，兔还在箱里
+
+团团坐在敞开的航空箱里，面前只有一张折过的复查单。听到前台喊它，团团先看一眼左边，再低头看单子。话音刚落，画外电话响了。
+
+- 前台说：「欸，团团。帮我接一下。」
+- 团团说：「姐，我来复查的。」
+- 前台说：「我知道。你就帮我问一句，昨晚吃没吃。」
+
+## 00:09 至 00:19 · 就这一通
+
+切到柜台上的黑色座机。前台一根手指按下免提，手离开，听筒一直架在座机上。
+
+- 团团说：「喂，我是团团。昨晚肯吃饭了没？」
+- 电话里的宠主说：「吃了。药给我原样吐回来了。」
+- 团团说：「行，我给医生留个话。」
+
+## 00:19 至 00:29 · 回访夹推过来了
+
+回到前台中景。三本薄回访夹原本放在电话旁。前台用手掌把它们一起推到箱口前，指尖点了一下最上面那本。
+
+- 前台说：「接得正好。这几个也等你回，最上面这个打三遍了。」
+- 团团说：「我脚都还没迈出来。」
+
+## 00:29 至 00:37 · 终于轮到复查
+
+诊室的门开了一点。医生从门内叫号。前台从柜台那头答话，门内留一个短停，切出去。
+
+- 医生说：「团团？到你了，进来吧。」
+- 前台说：「你去你去，电话我接。」
+
+## 00:37 至 00:49 · 你接了，活儿还在
+
+复查后回到同一个前台机位。团团在箱口坐稳。同事说话时把回访夹往它这边再推一点，最上面还是刚才点过的那本。
+
+- 前台说：「复查好啦？」
+- 团团说：「嗯，医生说我可以回家了。」
+- 前台说：「正好。打三遍那个我给你放最上面了。」
+- 团团说：「你刚不是帮我接了吗？」
+- 前台说：「接了啊。我说等你出来回。」
+
+## 00:49 至 00:59 · 说我还在里面
+
+同一部座机又响了。团团看一眼电话，两个前爪轻轻往后一挪，退回航空箱的暗处。前台留在画外。箱门开着，铃还在响。
+
+- 前台说：「又响了。」
+- 团团说：「你跟他说，我还在里面。」</pre></details>
+</section>
+<section class="panel" id="beats">
+  <h2>原片结构怎么用</h2>
+  <ul><li><strong>开头先让观众认出处境</strong>　原片用退热贴、马桶和催工作的电话让病假和工作同框。新版在前台放开门的航空箱和复查单，第一句却是请团团接电话。</li><li><strong>先答应一件小事</strong>　原片从催回消息，到裹着毯子开电脑。新版先接一通回访，让观众知道团团平时具体做什么，再拍三本夹板挪到箱口。</li><li><strong>答应照顾它的那句话，后面还要回来</strong>　原片病中让它赶紧好起来，当时顺嘴说还有个大项目。新版让前台在诊室叫号时说「电话我接」，等团团复查出来再说自己替它接了，可回访还得它做。</li><li><strong>把最后一下留给角色</strong>　原片结尾拍金金趴倒在桌沿。这里让团团趁铃一响退回航空箱，再说自己还在里面。前台听成诊室，观众看着它退进箱子。</li></ul>
+  <p class="source"><a href="https://www.douyin.com/video/7707671720538164534" target="_blank" rel="noopener noreferrer">金金很多巾的抖音原片</a></p>
+</section>
+<section id="shots">
+  <h2>逐段首帧和提示词</h2>
+  <p>四张 PNG 已放在桌面「即梦画布-团团来复查」。A 是已认可的首帧，B、C、D 从同一场景补出。第 03 和第 05 段都用 D。第 06 段等第 05 段出来，挑它最后一张干净画面接下去。</p>
+  <article class="shot" id="shot-01">
+      <figure><a href="385b3508fe370f.png" target="_blank" rel="noopener"><img src="385b3508fe370f.png" width="936" height="1664" loading="lazy" alt="A · 团团在前台"></a>
+      <figcaption>A · 团团在前台</figcaption></figure>
+      <div><p class="time">00:00 至 00:09 · 9 秒</p>
+      <h3>01　人到了，兔还在箱里</h3>
+      <p>团团坐在敞开的航空箱里，面前只有一张折过的复查单。听到前台喊它，团团先看一眼左边，再低头看单子。话音刚落，画外电话响了。</p><ul class="lines"><li><strong>前台</strong>　欸，团团。帮我接一下。</li>
+<li><strong>团团</strong>　姐，我来复查的。</li>
+<li><strong>前台</strong>　我知道。你就帮我问一句，昨晚吃没吃。</li></ul>
+      <p class="note">开头就看见航空箱和复查单。团团来当病号，同事把它当回来的员工。把工作量说成一句话，观众就明白为什么它肯先帮这一次。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-01">上传图作为实际首帧，生成9秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+团团是同一只白色垂耳兔，两只黑色下垂耳，单侧黑眼斑，原有体型和脸型保持一致。团团说话用画外配音，动物嘴部自然闭合。
+
+病号在箱里等叫号。第0至2秒，团团朝画面左边的蓝灰袖口抬眼。第2至6秒，它低眼看右下角那张折过的白纸，再抬眼。最后留一拍，兔子仍坐在箱里。前台只露画边一角蓝灰色袖口。旧柜台边沿和箱门全程稳在原位。
+
+保留室内底噪，结尾从左侧画外传来一次老式电话铃，铃声接到下一镜。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+前台说：「欸，团团。帮我接一下。」
+团团说：「姐，我来复查的。」
+前台说：「我知道。你就帮我问一句，昨晚吃没吃。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-01" aria-controls="prompt-01">复制本段提示词</button>
+      </div>
+    </article>
+<article class="shot" id="shot-02">
+      <figure><a href="67eb77b5b22d5a.png" target="_blank" rel="noopener"><img src="67eb77b5b22d5a.png" width="936" height="1664" loading="lazy" alt="B · 柜台电话近景"></a>
+      <figcaption>B · 柜台电话近景</figcaption></figure>
+      <div><p class="time">00:09 至 00:19 · 10 秒</p>
+      <h3>02　就这一通</h3>
+      <p>切到柜台上的黑色座机。前台一根手指按下免提，手离开，听筒一直架在座机上。</p><ul class="lines"><li><strong>团团</strong>　喂，我是团团。昨晚肯吃饭了没？</li>
+<li><strong>电话里的宠主</strong>　吃了。药给我原样吐回来了。</li>
+<li><strong>团团</strong>　行，我给医生留个话。</li></ul>
+      <p class="note">把接电话拍成一件具体的医院工作。团团熟悉这件事，也自然地帮了忙。后面同事继续把事递给它，观众才信。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-02">上传图作为实际首帧，生成10秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+
+保持参考图的座机近景和柜台方向。第0至2秒，一只蓝灰袖口的手从左边进，食指按黑色座机上的免提键一下，顺势撤走。第2至10秒，话机停在原位，保持近景，听筒一直平放在电话底座上。背景和话机按键保持稳定。
+
+电话铃在按键时停住，接一个短促的免提按键声。软键声之后留出通话的时间。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+团团说：「喂，我是团团。昨晚肯吃饭了没？」
+电话里的宠主说：「吃了。药给我原样吐回来了。」
+团团说：「行，我给医生留个话。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-02" aria-controls="prompt-02">复制本段提示词</button>
+      </div>
+    </article>
+<article class="shot" id="shot-03">
+      <figure><a href="ca096dc6490aef.png" target="_blank" rel="noopener"><img src="ca096dc6490aef.png" width="936" height="1664" loading="lazy" alt="D · 回访夹与团团"></a>
+      <figcaption>D · 回访夹与团团</figcaption></figure>
+      <div><p class="time">00:19 至 00:29 · 10 秒</p>
+      <h3>03　回访夹推过来了</h3>
+      <p>回到前台中景。三本薄回访夹原本放在电话旁。前台用手掌把它们一起推到箱口前，指尖点了一下最上面那本。</p><ul class="lines"><li><strong>前台</strong>　接得正好。这几个也等你回，最上面这个打三遍了。</li>
+<li><strong>团团</strong>　我脚都还没迈出来。</li></ul>
+      <p class="note">从一句话变成三本回访夹。纸挪到箱口，团团还坐着，下一个包袱省掉一句解释。最上面的那一本留到返场再用。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-03">上传图作为实际首帧，生成10秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+团团是同一只白色垂耳兔，两只黑色下垂耳，单侧黑眼斑，原有体型和脸型保持一致。团团说话用画外配音，动物嘴部自然闭合。
+
+沿用参考图的中景。蓝灰袖口的一只手从左侧伸进来，把靠近电话的三本薄夹板当作一摞在柜台上往右前方平推，停在航空箱前一掌远，手指轻点最上面那本，手撤出。夹板保持是一摞，箱和座机保持不动。团团先低眼看夹板，再抬眼看左侧，身体仍在箱内。
+
+柜台上有短促的纸板擦声和一次手指点纸的轻声。台词在物件推到位以后留半拍。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+前台说：「接得正好。这几个也等你回，最上面这个打三遍了。」
+团团说：「我脚都还没迈出来。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-03" aria-controls="prompt-03">复制本段提示词</button>
+      </div>
+    </article>
+<article class="shot" id="shot-04">
+      <figure><a href="46811bfd575941.png" target="_blank" rel="noopener"><img src="46811bfd575941.png" width="936" height="1664" loading="lazy" alt="C · 诊室门口"></a>
+      <figcaption>C · 诊室门口</figcaption></figure>
+      <div><p class="time">00:29 至 00:37 · 8 秒</p>
+      <h3>04　终于轮到复查</h3>
+      <p>诊室的门开了一点。医生从门内叫号。前台从柜台那头答话，门内留一个短停，切出去。</p><ul class="lines"><li><strong>医生</strong>　团团？到你了，进来吧。</li>
+<li><strong>前台</strong>　你去你去，电话我接。</li></ul>
+      <p class="note">医生把它叫走，前台又说会帮它。这里让观众以为电话这件事结束了。只拍门和叫号，把检查那段留在省略里。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-04">上传图作为实际首帧，生成8秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+
+沿用走廊正对磨砂玻璃门的低幅手持近景。门只打开一小段，穿工作服的人留在取景边缘，保留玻璃窗的反光。镜头在门开后停一拍，结束于门仍半开。画面停在诊室门外。
+
+门把和门轴各响一声，医生从门那头叫号，前台从离镜头稍远的柜台方向回答。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+医生说：「团团？到你了，进来吧。」
+前台说：「你去你去，电话我接。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-04" aria-controls="prompt-04">复制本段提示词</button>
+      </div>
+    </article>
+<article class="shot" id="shot-05">
+      <figure><a href="ca096dc6490aef.png" target="_blank" rel="noopener"><img src="ca096dc6490aef.png" width="936" height="1664" loading="lazy" alt="D · 回访夹与团团"></a>
+      <figcaption>D · 回访夹与团团</figcaption></figure>
+      <div><p class="time">00:37 至 00:49 · 12 秒</p>
+      <h3>05　你接了，活儿还在</h3>
+      <p>复查后回到同一个前台机位。团团在箱口坐稳。同事说话时把回访夹往它这边再推一点，最上面还是刚才点过的那本。</p><ul class="lines"><li><strong>前台</strong>　复查好啦？</li>
+<li><strong>团团</strong>　嗯，医生说我可以回家了。</li>
+<li><strong>前台</strong>　正好。打三遍那个我给你放最上面了。</li>
+<li><strong>团团</strong>　你刚不是帮我接了吗？</li>
+<li><strong>前台</strong>　接了啊。我说等你出来回。</li></ul>
+      <p class="note">观众先听到「可以回家」，再看见原位置的回访夹。同事的「我接」一语两用，她确实接了电话，也确实把工作留回来了。这一场是整条的转折。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-05">上传图作为实际首帧，生成12秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+团团是同一只白色垂耳兔，两只黑色下垂耳，单侧黑眼斑，原有体型和脸型保持一致。团团说话用画外配音，动物嘴部自然闭合。
+
+同一前台中景，复查后回到窗口。第0至4秒，团团在原箱口看向左边，座机和回访夹在柜台上。第4至9秒，蓝灰色袖口的人把原来那摞夹板沿柜台往箱口平推到一掌远，手离开画面。等到最后一句说完，团团垂眼看一下最上面那本，然后停住。结束时箱门依然敞开，电话和夹板都留在画内。
+
+给前台最后一句留一处小停顿，夹板擦过柜台轻响，底噪沿用前台场景。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+前台说：「复查好啦？」
+团团说：「嗯，医生说我可以回家了。」
+前台说：「正好。打三遍那个我给你放最上面了。」
+团团说：「你刚不是帮我接了吗？」
+前台说：「接了啊。我说等你出来回。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-05" aria-controls="prompt-05">复制本段提示词</button>
+      </div>
+    </article>
+<article class="shot" id="shot-06">
+      <figure><a href="ca096dc6490aef.png" target="_blank" rel="noopener"><img src="ca096dc6490aef.png" width="936" height="1664" loading="lazy" alt="D · 回访夹与团团（备用，优先用 05 尾帧）"></a>
+      <figcaption>D · 回访夹与团团（备用，优先用 05 尾帧）</figcaption></figure>
+      <div><p class="time">00:49 至 00:59 · 10 秒</p>
+      <h3>06　说我还在里面</h3>
+      <p>同一部座机又响了。团团看一眼电话，两个前爪轻轻往后一挪，退回航空箱的暗处。前台留在画外。箱门开着，铃还在响。</p><ul class="lines"><li><strong>前台</strong>　又响了。</li>
+<li><strong>团团</strong>　你跟他说，我还在里面。</li></ul>
+      <p class="note">前面「里面」指诊室，画面上的团团已经退回箱子。「躲进去」是它这次自己做的事，笑点落在动作上。停一记铃，剪掉。</p>
+      <details><summary>查看分段提示词</summary>
+        <pre id="prompt-06">上传图作为实际首帧，生成10秒竖屏视频，单镜头。同一间普通社区宠物医院，保留参考图的旧柜台、顶灯和灰蓝色。手机纪实质感，来自现有光线。
+团团是同一只白色垂耳兔，两只黑色下垂耳，单侧黑眼斑，原有体型和脸型保持一致。团团说话用画外配音，动物嘴部自然闭合。
+
+优先以上一段稳住的尾帧为首帧，同一个中景，同一柜台，同一摞夹板。第0至3秒，黑电话在左侧响，团团看过去，原地停一拍。第3至8秒，团团以自然四足姿态往航空箱深处退小半步，仍能辨认黑耳和眼斑。第8至10秒，箱门保持敞开，团团停在半暗处，留一次电话铃后结束。人留在画外。
+
+同一部座机的铃声设置在最前及结尾。团团话速慢一点，只说一句。保留结尾的短停，剪在下一次铃声之后。 视频音轨只保留自然环境与道具声。下面的对白用于安排动作和停顿，留足说话时间，统一对白与字幕在剪辑时加入。
+前台说：「又响了。」
+团团说：「你跟他说，我还在里面。」</pre>
+      </details>
+      <button type="button" data-copy="prompt-06" aria-controls="prompt-06">复制本段提示词</button>
+      </div>
+    </article>
+  <a href="48e1a97f50dcb3.txt">打开六段提示词 TXT</a>
+</section>
+<section class="panel" id="canvas">
+  <h2>在即梦画布里跑</h2>
+  <ol>
+    <li>登录<a href="https://jimeng.jianying.com/ai-tool/home?createTab=canvas" target="_blank" rel="noopener noreferrer">即梦</a>，进「短剧工作室」并新建短剧画布，项目叫「团团来复查」。添加一个「文本」节点，粘贴完整剧本。</li>
+    <li>添加四个图片节点，分别上传桌面文件夹里的 A、B、C、D。添加六个视频节点，用 01 到 06 编号，按每段上方的首帧选择连到图片。视频节点选图生视频或首尾帧模式，将对应图设为首帧。区分左边的首帧与右边的尾帧，右边留空。</li>
+    <li>先做 03 和 05，确认同一只兔子、同一个箱口、同一摞夹板能接得上。将该段提示词贴进该段视频节点，优先选当前界面可用的 Seedance 2.5。画幅沿用竖屏首帧，时长按段落填。界面只给固定选项时选够用的下一档，再把多余的尾巴剪掉。</li>
+    <li>第 05 段完成后，选一个兔子停住、夹板完整的末帧，用视频节点的「抽帧」取出来。在 06 视频节点把它接成首帧，再贴 06 的提示词。</li>
+    <li>按 01 至 06 放入多轨编辑器。电话铃从 01 末尾接到 02，诊室叫号后的跳切省掉复查过程。按剧本把同一个前台嗓音贯穿全片，团团另用一个平静的声音。可录音上传音频节点，也可在多轨里配音。电话里的宠主单独录一句，处理成免提听感。生成画面时保留铃声和道具声，最后统一配对白。</li>
+    <li>预览的时候先听「电话我接」到「我说等你出来回」能不能接得上，再看最后一句时团团有没有真的退进航空箱。保留两处短停，其余多余留白剪掉，初剪落在约 59 秒。</li>
+  </ol>
+  <p class="source"><a href="https://jimeng.jianying.com/tutorials/drama-studio/canvas" target="_blank" rel="noopener noreferrer">即梦官方短剧画布手册</a></p>
+</section>
+</main>
+<script>
+function localCopy(value, button){
+  const field = document.createElement("textarea");
+  field.className = "copy-fallback";
+  field.value = value;
+  document.body.append(field);
+  field.focus({preventScroll:true});
+  field.select();
+  try{return document.execCommand("copy");}finally{field.remove();button.focus({preventScroll:true});}
+}
+for(const button of document.querySelectorAll("[data-copy]")){
+  const label=button.textContent;
+  let timer;
+  button.addEventListener("click",async()=>{
+    clearTimeout(timer);
+    const node=document.getElementById(button.dataset.copy);
+    try{await navigator.clipboard.writeText(node.textContent);}
+    catch{
+      if(!localCopy(node.textContent,button)){
+        const details=node.closest("details");
+        if(details) details.open=true;
+        window.getSelection()?.selectAllChildren(node);
+        button.textContent="已选中，请手动复制";
+        return;
+      }
+    }
+    button.textContent="已复制";
+    timer=setTimeout(()=>{button.textContent=label;},1800);
+  });
+}
+</script>
+</body></html>

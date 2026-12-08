@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不用种的猫草｜宠业内容工作台</title>
+<script>
+if (new URLSearchParams(location.search).get("embedded") === "1") {
+  document.documentElement.dataset.embedded = "true";
+}
+</script>
+<style>
+:root{color-scheme:light;font-family:"PingFang SC","Hiragino Sans GB",system-ui,sans-serif;color:#202827;background:#fff;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0}
+.layout{height:100dvh;display:grid;grid-template-columns:268px minmax(0,1fr)}
+.sidebar{overflow:auto;background:#f7f8f6;border-right:1px solid #e7ebe6;padding:28px 16px 22px}
+.brand,.message-by{display:flex;align-items:center;gap:10px;font-weight:650}
+.brand{font-size:17px;padding:2px 9px}
+.mark{flex:none;width:31px;height:31px;display:grid;place-items:center;border-radius:9px;background:#315950;color:#fff;font-size:15px}
+nav{display:grid;gap:4px;margin-top:33px}
+nav h2{color:#5e6b65;font-size:13px;font-weight:600;margin:0 10px 9px}
+nav a{display:block;padding:10px 11px;font-size:15px;line-height:1.5;border-radius:9px;text-decoration:none;color:#44504a}
+nav a[aria-current="page"]{color:#20483d;background:#e5ede8;font-weight:650}
+nav a:hover{background:#eef1ed}
+.thread{display:flex;flex-direction:column;min-width:0;min-height:0}
+header{height:65px;flex:none;display:flex;align-items:center;padding:0 31px;border-bottom:1px solid #e9ede9}
+html[data-embedded="true"] header{padding-right:92px}
+h1{font-size:17px;line-height:1.4;font-weight:650;margin:0}
+main{flex:1;min-height:0;overflow:auto;scrollbar-color:#cbd7d0 transparent}
+.conversation{max-width:1000px;padding:26px 45px 42px;margin:auto}
+.message{font-size:19px;line-height:1.65;margin:0 0 28px;overflow-wrap:anywhere}
+.message:last-child{margin-bottom:0}
+.user{display:flex;justify-content:flex-end}
+.user .body{max-width:84%;background:#eff3f1;border-radius:16px 16px 4px 16px;padding:14px 19px}
+.message-by{margin-bottom:11px;font-size:15px;color:#354d45}
+.message-by .mark{width:25px;height:25px;font-size:12px;border-radius:7px}
+p,ul,ol{margin:0 0 12px}
+.body > :last-child,.shot > :last-child{margin-bottom:0}
+ul{padding-left:25px}
+li+li{margin-top:8px}
+strong{font-weight:660;color:#1d2824}
+.body a{font-weight:600;color:#146052;text-underline-offset:4px}
+.frames{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 20px}
+.frames figure{flex:0 1 178px;min-width:0;margin:0;font-size:14px;line-height:1.5;color:#465952}
+.frames img{display:block;width:100%;height:auto;border-radius:10px;background:#e9ede9;margin-bottom:5px}
+.shot{padding:12px 0;border-top:1px solid #e7ece8}
+.shot p{margin:0}
+.shot p:first-child{margin-bottom:4px}
+a:focus-visible,main:focus-visible{outline:2px solid #366a5e;outline-offset:-2px}
+@media(max-width:780px){.layout{grid-template-columns:1fr}.sidebar{display:none}header{padding-inline:16px}.conversation{padding:20px}.user .body{max-width:96%}.message{font-size:17px}.frames figure{flex:0 1 calc((100% - 12px)/2);max-width:178px}}
+ 
+.frames{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.frames img{margin-bottom:4px}
+.frames figure{font-size:12px}
+.shot p{margin-bottom:7px}
+.shot p:last-child{margin-bottom:0}
+.source,.note{font-size:14px;color:#506059}
+.note{display:block;text-align:right;margin-top:5px}
+.prompt{border:1px solid #d7e3dc;background:#f4f8f5;border-radius:12px;margin:14px 0 18px}
+.prompt-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid #d7e3dc;padding:10px 15px;font-size:15px;font-weight:650}
+.prompt-actions{display:flex;align-items:center;gap:10px}
+.prompt button{font:inherit;color:#1c5848;background:#fff;border:1px solid #aebfb5;border-radius:7px;padding:6px 10px;cursor:pointer}
+.prompt button:hover{background:#e7f1eb}
+.prompt button:focus-visible{outline:2px solid #366a5e;outline-offset:2px}
+.prompt pre{margin:0;padding:15px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:17px;line-height:1.65}
+.copy-buffer{position:fixed;left:-9999px;top:0;opacity:0}
+@media(max-width:1020px){.frames{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:460px){.frames{grid-template-columns:repeat(2,minmax(0,1fr))}.prompt-bar,.prompt pre{padding-inline:11px}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">工</span>宠业内容工作台</div>
+    <nav aria-label="对话列表">
+      <h2>最近对话</h2>
+      <a href="#m0" aria-current="page">不用种的猫草</a>
+      <a href="cf36adc80df3a0.html">毛豆宠物医院，就诊沟通怎么拍</a>
+      <a href="9593d32e994488.html">猫咪店员怎么拍</a>
+      <a href="1d57ed724b4bc9.html">沉浸式洗猫，替换出镜猫</a>
+    </nav>
+  </aside>
+  <div class="thread">
+    <header><h1>一头小奶猪🍼 · 不用种的猫草</h1></header>
+    <main aria-label="聊天消息" tabindex="0">
+      <div class="conversation">
+        <article id="m0" class="message user" aria-label="用户">
+          <div class="body"><p><a href="https://www.douyin.com/video/7259347025362210083" target="_blank" rel="noopener noreferrer">https://www.douyin.com/video/7259347025362210083</a></p></div>
+        </article>
+        <article id="m1" class="message assistant" aria-label="工作台">
+          <div class="message-by"><span class="mark" aria-hidden="true">工</span>工作台</div>
+          <div class="body">
+            <p>这条 17 秒，第一镜就让猫叼着一根猫草棒，盒子摆在镜头前，同时报 9 块 8。等观众看清了卖什么，才切到毛球，再回到猫面前做给你看怎么喂。</p>
+            <p><strong>文案先报低价，中间用一次喂食串起卖点，最后把价格再亮一遍。</strong></p>
+            <ul>
+              <li><strong>00:00–00:05.73</strong>　用一句带情绪的反问把 9 块 8 说出来。紧接着抛出处理毛球要花大几千的说法。前后两个数字放在一起，给后面的产品做价格对照。</li>
+              <li><strong>00:05.73–00:10.97</strong>　从毛球风险转回自己的日常喂法。先说每天给猫一根，手就从盒里拿一根递过去。接着说配料简单，镜头转到手上，把棒掰开给你看。</li>
+              <li><strong>00:10.97–00:17.03</strong>　连续讲排毛、增肥发腮和磨牙，画面几次回到猫的嘴边。结尾拉回整盒，黄色 9.8 和催买的话一起出现。</li>
+            </ul>
+            <p><strong>每个卖点用了不同的画面。</strong> 包装让你认得商品，断面让你看见质地，猫的反应让你知道镜头里发生了什么。</p>
+            <section class="shot">
+              <p><strong>「不用种」｜开头见盒，00:05.73 看到怎么取用</strong></p>
+              <p>这句话写在发布配文里。正片先拍开着的透明盒，里面已经装着做好的绿棒。喂食段接着拍手从盒里抽一根，直接递给猫。两镜连起来，把「现成、拿出来就能喂」拍清楚了。开头盒面露出产品名和正标。</p>
+            </section>
+            <section class="shot">
+              <p><strong>毛球和处置费用｜00:02.90–00:05.73</strong></p>
+              <p>说到毛球时，用夹子把猫模型上的灰毛团夹开。说到花大几千时，切到猫仰躺接受操作的镜头。模型让问题变得好想象，下一镜让开支听起来像发生过。能确认的是用了模型和操作画面，猫的情况和实际费用需要另外核对。</p>
+            </section>
+            <section class="shot">
+              <p><strong>「每天一根」｜00:05.73–00:08.07</strong></p>
+              <p>作者说的是自己怎么喂。镜头给一次连续动作，手拿起一根，猫凑过来舔咬。画面能确认这一次试吃。「每天」来自作者自述，适用的喂食量需要另看产品说明。</p>
+            </section>
+            <section class="shot">
+              <p><strong>「只有肉跟猫草」｜00:08.07–00:10.97</strong></p>
+              <p>说配料简单时双手掰开棒，说到肉和猫草时切到单支断面，用白色虚线圈住它。纤维和断面确实看得见。开场和结尾主要露正标，全片没有单独停下来给人逐项读配料表。成分种类与是否只有两项，仍然是作者的说法。</p>
+            </section>
+            <section class="shot">
+              <p><strong>排毛、增肥发腮和磨牙｜00:10.97–00:15.80</strong></p>
+              <p>讲排毛与增肥发腮时，镜头一直给猫的正脸和舔咬。讲磨牙才切低机位，让嘴巴张开、牙和棒碰到的动作更明显。画面能确认的是一次喂食和接触。排毛、体重或脸型变化、牙齿变化都需要另外的证据。</p>
+            </section>
+            <section class="shot">
+              <p><strong>9 块 8｜开头报，00:15.80 再用大字提示</strong></p>
+              <p>开头画面让猫、棒和包装正面同框，中间把 9 块 8 和「花大几千」并置，最后用黄色数字和一句催买收尾。这是原片报价。片中没交代优惠券、活动期限或 9 块 8 按什么单位计价。</p>
+            </section>
+            <div class="frames" aria-label="原片关键帧">
+                <figure><a href="32622636051626.jpg" target="_blank" rel="noopener noreferrer"><img src="32622636051626.jpg" width="540" height="960" alt="猫叼着一根绿棒，前景是盒正标和报价字幕"></a><figcaption>00:01.20　开场同框报价</figcaption></figure>
+                <figure><a href="466f0049a10640.jpg" target="_blank" rel="noopener noreferrer"><img src="466f0049a10640.jpg" width="540" height="960" alt="夹子夹起摆在猫模型上的灰毛团"></a><figcaption>00:03.65　模型和毛团</figcaption></figure>
+                <figure><a href="122e288bcd2e3c.jpg" target="_blank" rel="noopener noreferrer"><img src="122e288bcd2e3c.jpg" width="540" height="960" alt="手从透明盒中取出一根猫草棒，递到猫嘴边"></a><figcaption>00:06.90　取出再递给猫</figcaption></figure>
+                <figure><a href="5c7d530b1c94dc.jpg" target="_blank" rel="noopener noreferrer"><img src="5c7d530b1c94dc.jpg" width="540" height="960" alt="白色虚线圈住绿棒掰开后的纤维断面"></a><figcaption>00:10.25　白圈标出断面</figcaption></figure>
+                <figure><a href="8fedbf3b192fec.jpg" target="_blank" rel="noopener noreferrer"><img src="8fedbf3b192fec.jpg" width="540" height="960" alt="猫张嘴与手持绿棒接触"></a><figcaption>00:14.55　低角度拍嘴</figcaption></figure>
+                <figure><a href="ca39535c861434.jpg" target="_blank" rel="noopener noreferrer"><img src="ca39535c861434.jpg" width="540" height="960" alt="猫和整盒绿棒同框，叠黄色 9.8 和催买字幕"></a><figcaption>00:16.45　整盒加大字</figcaption></figure>
+            </div>
+            <p>真要借这条，最容易复用的是三个接得上的镜头。盒里拿出来，手上拍清楚，再拍猫自己靠过来。我可以按这个顺序把卖点呈现写成一版 AIGC 提示词，先给你看怎么拍。</p>
+            <p class="source">总表归类为宠物带货（电商） → 投流型 → 卖点与优惠。实际投放待核。<br><a href="https://www.douyin.com/video/7259347025362210083" target="_blank" rel="noopener noreferrer">抖音原帖</a></p>
+          </div>
+        </article>
+        <article id="m2" class="message user" aria-label="用户">
+          <div class="body">
+            <p>先把提示词给我看。要换产品还是换猫，我看完再定。</p>
+            <small class="note">演示回复</small>
+          </div>
+        </article>
+        <article id="m3" class="message assistant" aria-label="工作台">
+          <div class="message-by"><span class="mark" aria-hidden="true">工</span>工作台</div>
+          <div class="body">
+            <p>给你一版 15 秒镜头方案。先看得见产品怎么拿、长什么样，再给猫一个自然反应。产品和猫暂用占位，等你选好再填对应参考。</p>
+            <div class="prompt">
+              <div class="prompt-bar">
+                <span>AIGC 提示词</span>
+                <div class="prompt-actions"><a href="c63acf566ad4fd.txt" download>TXT</a><button id="copy-prompt" type="button" aria-live="polite">复制提示词</button></div>
+              </div>
+              <pre id="prompt-content">生成一条约 15 秒、9:16 的写实宠物零食镜头演示。场景是同一个下午、窗边的客厅。一张低桌，背景是虚焦的浅色沙发，画面自然，像手机近距离拍摄。使用【确认后的产品参考】与【确认后的出镜猫参考】。等确定要演示换哪一项，只使用该项的新参考，另一项按已确认的基准参考呈现。全片使用同一只猫、同一包装和同一双手，保持毛色、包装外形、产品尺寸与桌面方向一致。
+
+0–3 秒，低机位近景。把打开的商品包装摆在前景，猫在后方自己靠近，闻到包装开口后稍作停顿。箱口和产品本体同框。手从画面右侧进入，准备取一份。开头让观众先认出卖的东西。
+
+3–6 秒，从同一侧略俯拍。手从包装里直接取出一份，举到镜头前停一拍。镜头跟到手指，讲清产品从哪里来、拿出来长什么样。取用方式按真实包装操作。
+
+6–9 秒，切到产品特写。若是适合掰开的棒状产品，拍手轻轻掰开，把断面停在清晰焦点里。其他形态按实物改成能看清质地的动作。若确需展示配料，另用可读的真实包装背标素材，保留一拍让观众看标签。
+
+9–13 秒，切回同一只猫的视线高度。手把适合试吃的一小份停在猫鼻子前方，等它自己靠近。根据参考里能成立的动作，拍一次闻、舔或轻咬，停在真实的接触时刻。参考只拍到闻，就在闻过后收镜。
+
+13–15 秒，切到包装和产品同框的定镜，保持两秒。预留简洁的字幕区。生成时只留轻微包装和手部动作声。产品说明、成分、价格或优惠如有核准信息，用后期字幕添加。演示的字幕区先留空，避免自动出字、虚构配料和功效、虚构购买反馈，或借猫的反应暗示长期效果。</pre>
+            </div>
+            <p><strong>看完你想先演示换产品，还是换出镜猫？</strong> 换产品可以先给包装正反面和实物图。换猫可以先给一段它闻或试吃的清晰近景。</p>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+</div>
+<script>
+const embedded = window.parent !== window && document.documentElement.dataset.embedded === "true";
+document.addEventListener("keydown", event => {
+  if (embedded && event.key === "Escape" && !event.repeat) {
+    window.parent.postMessage("workbench-close", "*");
+  }
+});
+
+const copyButton = document.getElementById("copy-prompt");
+const promptContent = document.getElementById("prompt-content");
+let resetLabel;
+
+function copyFromLocalFile(value) {
+  const field = document.createElement("textarea");
+  field.className = "copy-buffer";
+  field.value = value;
+  document.body.append(field);
+  field.select();
+  try {
+    return document.execCommand("copy");
+  } catch {
+    return false;
+  } finally {
+    field.remove();
+    copyButton.focus({preventScroll: true});
+  }
+}
+
+copyButton.addEventListener("click", async () => {
+  const value = promptContent.textContent;
+  try {
+    await navigator.clipboard.writeText(value);
+  } catch {
+    if (!copyFromLocalFile(value)) {
+      window.getSelection().selectAllChildren(promptContent);
+      copyButton.textContent = "已选中，请手动复制";
+      return;
+    }
+  }
+  copyButton.textContent = "已复制";
+  window.clearTimeout(resetLabel);
+  resetLabel = window.setTimeout(() => { copyButton.textContent = "复制提示词"; }, 2000);
+});
+</script>
+</body>
+</html>

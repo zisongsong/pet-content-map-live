@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沉浸式洗猫怎么拍｜宠业内容工作台</title>
+<style>
+:root {
+  color-scheme: light;
+  font: 17px/1.67 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #1f342b;
+  background: #f5f7f3;
+  --muted: #51675b;
+  --border: #dce4db;
+  --green: #1b6048;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--green); text-underline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #257b60; outline-offset: 4px; }
+p, figure { margin: 0; }
+.shell { display: grid; grid-template-columns: 258px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); height: 100dvh; overflow: hidden; }
+.sidebar { background: #edf2eb; border-right: 1px solid var(--border); padding: 21px 16px; overflow: auto; }
+.brand { display: flex; align-items: center; gap: 10px; color: #1c3e30; font-size: 16px; font-weight: 720; }
+.mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: #226149; color: white; font-size: 14px; flex: none; }
+.sidebar h2 { margin: 37px 10px 9px; color: var(--muted); font-size: 13px; font-weight: 650; }
+.sidebar nav { display: grid; gap: 4px; }
+.sidebar nav a { padding: 9px 11px; border: 1px solid transparent; border-radius: 8px; color: #3c5549; text-decoration: none; font-size: 14px; }
+.sidebar nav a:hover { background: #f8fbf7; }
+.sidebar nav a[aria-current="page"] { background: #fff; border-color: var(--border); color: #1d4f3c; font-weight: 690; }
+.workspace { display: grid; grid-template-rows: auto minmax(0, 1fr); min-width: 0; min-height: 0; }
+.top { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 26px; background: #fcfdfa; border-bottom: 1px solid var(--border); }
+.top h1 { font-size: 16px; line-height: 1.4; margin: 0; font-weight: 680; }
+.top span { font-size: 13px; color: var(--muted); }
+.scroll { overflow: auto; scrollbar-color: #b6c5b8 transparent; }
+.chat { max-width: 886px; margin: 0 auto; padding: 28px 24px 36px; }
+.message + .message { margin-top: 24px; }
+.from-user { max-width: min(86%, 646px); margin-left: auto; }
+.sender { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; color: #3e5c4d; font-size: 13px; font-weight: 670; }
+.from-user .sender { justify-content: flex-end; }
+.from-user .mark { width: 26px; height: 26px; background: #d5e6d3; color: #25503b; font-size: 12px; }
+.from-workbench .mark { width: 26px; height: 26px; font-size: 12px; }
+.bubble { padding: 12px 16px; background: #e2efdf; border: 1px solid #d6e7d1; border-radius: 12px 4px 12px 12px; }
+.bubble a { display: inline-block; margin-top: 3px; font-size: 14px; overflow-wrap: anywhere; }
+.answer { background: #fff; border: 1px solid var(--border); border-radius: 4px 14px 14px 14px; padding: 17px 23px 20px; overflow-wrap: anywhere; }
+.answer h2 { margin: 15px 0 3px; font-size: 17px; line-height: 1.52; color: #1c513c; }
+.answer p + p { margin-top: 9px; }
+.answer p.lead { font-weight: 720; }
+.answer ul { padding-left: 1.24em; margin: 8px 0 0; }
+.answer li + li { margin-top: 5px; }
+.post { display: grid; gap: 2px; padding: 10px 13px; margin-bottom: 12px; border: 1px solid #e1e8df; border-radius: 8px; background: #f3f7f0; }
+.post a { font-weight: 690; text-decoration-color: #89b19b; }
+.post small, figcaption, .source { color: var(--muted); font-size: 13px; }
+.source { margin-top: 14px; }
+.source a + a { margin-left: 12px; }
+.pull { padding: 11px 14px; margin: 9px 0; background: #f3f7f0; border-left: 3px solid #87b39b; border-radius: 0 6px 6px 0; }
+.frames, .refs { display: grid; gap: 9px; margin-top: 12px; }
+.frames { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.refs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.frames img, .refs img { display: block; width: 100%; height: 136px; object-fit: contain; background: #eaf0e8; border-radius: 7px; }
+.refs img { height: 139px; }
+figcaption { padding-top: 4px; text-align: center; line-height: 1.45; }
+details { margin-top: 10px; color: var(--green); font-size: 14px; }
+summary { cursor: pointer; width: fit-content; }
+details .refs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+video { display: block; width: min(100%, 456px); aspect-ratio: 9/8; background: #203329; border-radius: 8px; margin: 12px 0 9px; }
+.message[data-capture] { scroll-margin-top: 25px; }
+.embedded .top { padding-right: 108px; }
+.embedded .top span { display: none; }
+.video-slot { width: min(100%, 456px); aspect-ratio: 9/8; margin: 12px 0 9px; }
+.video-slot video { width: 100%; margin: 0; }
+.video-stage {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; border: 0; padding: 0; background: #07110d; overflow: hidden;
+}
+.video-stage[open] { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+.video-stage video { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; margin: 0; border-radius: 0; object-fit: contain; background: #07110d; }
+.video-stage button {
+  position: absolute; z-index: 1; left: 12px; top: 10px;
+  min-height: 34px; padding: 4px 10px; border: 1px solid #abc5b5; border-radius: 7px;
+  background: #18392ded; color: white; font: inherit; font-size: 13px; font-weight: 650; line-height: 1.35; cursor: pointer;
+}
+.video-stage button:focus-visible { outline: 3px solid #b5e7cd; outline-offset: 2px; }
+@media (max-width: 900px) {
+  .shell { grid-template-columns: 209px minmax(0, 1fr); }
+  .chat { padding: 22px 17px 36px; }
+  .answer { padding: 15px 17px; }
+}
+@media (max-width: 650px) {
+  .shell { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .top { padding: 10px 16px; }
+  .chat { padding: 17px 12px 30px; font-size: 16px; }
+  .from-user { max-width: 92%; }
+  .refs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">台</span>宠业内容工作台</div>
+    <h2>会话</h2>
+    <nav aria-label="工作台会话">
+      <a href="#chat" aria-current="page">沉浸式洗猫怎么拍</a>
+      <span >宠业直播第二轮制作</span>
+      <span >沉浸式洗猫换猫参考图</span>
+      <span >宠业内容工作台基建</span>
+      <span >归拢宠业爆款视频链接文档</span>
+    </nav>
+  </aside>
+  <div class="workspace">
+    <header class="top"><h1>沉浸式洗猫怎么拍</h1><span>私有预跑</span></header>
+    <main id="chat" class="scroll" aria-label="工作台对话" tabindex="0">
+      <div class="chat">
+        <div class="message from-user" data-capture="01-为什么火">
+          <div class="sender">小松<span class="mark" aria-hidden="true">松</span></div>
+          <div class="bubble">
+            <p>先拆这条为什么会火。先看作者主页，再回到这条，看看它有哪些东西是每一条都在用的。</p>
+            <a href="https://www.douyin.com/video/7674096403391499572">https://www.douyin.com/video/7674096403391499572</a>
+          </div>
+        </div>
+        <div class="message from-workbench">
+          <div class="sender"><span class="mark" aria-hidden="true">台</span>宠业内容工作台</div>
+          <article class="answer">
+            <div class="post">
+              <a href="https://www.douyin.com/video/7674096403391499572">第一视角宠物店沉浸式洗猫 vlog</a>
+              <small>柚子宠物·猫研社cici · 约 36.5 万赞（12 月 7 日采集）</small>
+              <small>宠物店 / 服务实拍 / 洗护过程</small>
+            </div>
+            <p class="lead">你昨晚翻主页时看到，同样拍洗猫，有多条做到千赞、万赞，这条金渐层做到三十多万赞。放在一起看，能拆出这家店反复拍得下去的东西。</p>
+
+            <h2>「叮叮叮，来客人了」一响，就知道有一单新客</h2>
+            <p>片头从柜台开始，迎客声一出来，紧接着就有人把猫包放到面前。按铃和「来客人了」是你指出的账号记号。熟悉的观众一听就认得，新观众也马上知道接下来要跟一只猫进店。</p>
+
+            <h2>从接待拍到写真，能跟完一单真实服务</h2>
+            <p>顾客把猫送来，店员接待、登记猫的信息，介绍洗护套餐。接着是洗澡、吹干和整理，最后还给洗完的猫拍一组精心布置的写真。这项额外服务给故事收了尾，也让新客看清楚来这家店会经历什么、最后能拿到什么。</p>
+
+            <h2>流程可以一样，每只猫的状态和反应会变</h2>
+            <p>这期金渐层刚到时还有点睡蒙，全片的看点之一是它在洗护中相当配合。你在主页还看到脾气大的、毛打结的、很多年没出门而怕生的。每次把这只猫的来历、当天的状态和当场的反应拍进去，接待、洗护、写真这套顺序就能一直拍下去。</p>
+
+            <h2 data-capture="02-荡洗和对白">荡洗给了观众一个平时很难看到的角度</h2>
+            <p>镜头在洗护师这边，贴着洗槽。水里的侧摆、托起的湿背、翻到仰面时露出的胸腹和前爪都能看清。你说这段动作观感很温柔，也是非从业者平时很少能看到的画面。对要拍服务的人来说，这比再补一个常见的冲水镜头更值得找。</p>
+
+            <h2>她在跟这只猫聊天，话一句句接在动作上</h2>
+            <p>水面一晃，猫还相当淡定，她就顺着水波逗它，说它「经历过大风大浪了是不是」。要换姿势时，先问它「好不好」。翻到仰面，又夸它是「最配合的小猫咪」。同一个动作里既有玩笑，也有哄猫的语气，像在对小宝贝说话。猫的表情、她手上的动作和这句对白，会在同一个时间点被观众看到。</p>
+
+            <div class="pull">你先看主页有没有一套拍法被多次用成，再拆这一单里哪些细节只属于这只猫。按铃认得出这家店，完整服务让人跟得下去，少见的镜头和对这只猫说的话才是这一条新鲜的部分。</div>
+            <p class="source"><a href="https://www.douyin.com/video/7674096403391499572">抖音原帖</a></p>
+          </article>
+        </div>
+
+        <div class="message from-user" data-capture="03-门店怎么拍">
+          <div class="sender">小松<span class="mark" aria-hidden="true">松</span></div>
+          <div class="bubble">如果是在我自己的店里，最值得借的是什么？如果只做一段 AI 替换，你选哪一截？</div>
+        </div>
+        <div class="message from-workbench">
+          <div class="sender"><span class="mark" aria-hidden="true">台</span>宠业内容工作台</div>
+          <article class="answer">
+            <p class="lead">门店实拍，借一单真实的洗护过程。AI 对照，选原片 02:43–02:58 的荡洗。</p>
+
+            <h2>实拍怎么借</h2>
+            <p>用自己店里就有的迎客动作做固定开头。胸前挂 Pocket 或用穿戴相机，从顾客送猫进门开始，拍登记和沟通、洗、吹干和整理，有修剪也照实拍。把当天这只猫的状态说清楚，等它真的抬头、缩爪或肯配合时再接话。结尾按照你店里真实的交付收尾，有写真就拍写真，有洗护记录或交接就拍那一刻。</p>
+            <p>拍摄前再从这一单挑一个顾客平时几乎看不到的动作，留出一个能看清手、宠物和工具的近镜头。洗护师怎么照顾它，观众在这一段就能看出来。</p>
+
+            <h2>为什么选 02:43–02:58</h2>
+            <p>从水面侧摆、低头，到托起转背、弯身，再到仰面收爪，这 15 秒集中展示了最有辨识度的画面。原片在约 02:58 接到准备浴盐，可以在换项目之前切出荡洗这一小段。第一视角、手和猫的接触、湿毛与水面都能逐点做前后对照。</p>
+            <div class="frames" aria-label="原片关键画面">
+              <figure><img src="3cd4beeeedb928.jpg" alt="原片金渐层横在水面上"><figcaption>02:43.0 · 水面侧身</figcaption></figure>
+              <figure><img src="35f5ddc67494e3.jpg" alt="原片金渐层被托起，湿背朝相机"><figcaption>02:51.1 · 托起转背</figcaption></figure>
+              <figure><img src="061be85b52828e.jpg" alt="原片金渐层仰脸，前爪屈起"><figcaption>02:57.9 · 仰面收爪</figcaption></figure>
+            </div>
+            <h2>你想用自家宠物的实拍，还是我帮你生成一只？</h2>
+            <p>这段建议换成另一只体型接近的猫。横在水里、翻身、收爪这几个动作连着走，换成狗就得重新设计手怎么托、宠物怎么转。</p>
+            <ul>
+              <li><strong>用自家宠物。</strong>发同一只猫清楚的正脸、侧脸和侧身全身照。有背面花纹、胸腹或前爪的照片也一起发。已有洗护实拍的话，可以再给一小段看得出湿毛和动作的视频。我先看素材够不够覆盖这 15 秒。</li>
+              <li><strong>让我生成。</strong>告诉我想要什么毛色和体型。没有特定要求，我可以先做一只体型接近、和金渐层区别明显的灰白猫，把需要的湿毛角度配齐给你看。</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="message from-user" data-capture="04-为什么换猫">
+          <div class="sender">小松<span class="mark" aria-hidden="true">松</span></div>
+          <div class="bubble">这次你帮我生成一只灰白猫。先把同一只猫各个角度的参考图出齐给我看。</div>
+        </div>
+        <div class="message from-workbench">
+          <div class="sender"><span class="mark" aria-hidden="true">台</span>宠业内容工作台</div>
+          <article class="answer">
+            <p class="lead">首轮只换猫。用体型接近的灰白短毛猫，灰白和原片的金色有明显差别。</p>
+            <p>原场景、第一视角和荡洗的动作都沿用作对照。猫横在水面时，手托住前胸和后侧，转身会换支撑位置，末尾仰面还能看见前爪收起来。参考图会跟着这些变化走。</p>
+            <h2>同一只灰白猫，按原片补齐 9 个角度</h2>
+            <p>四张代表图先看大动作，整组补上近侧低头、转到背面、转头和最后仰面的过渡。验图时逐张对花纹、体型、湿毛、手的位置和水面遮挡，尤其看 02:50 前后转身和 02:55 附近切到仰面有没有接上。</p>
+            <div class="refs">
+              <figure><img src="33a7d25b23b25a.jpg" alt="灰白猫在水面侧身"><figcaption>02:43.0 · 水面侧身</figcaption></figure>
+              <figure><img src="4f33a36f55814a.jpg" alt="灰白猫被托起露出湿背"><figcaption>02:51.1 · 托起转背</figcaption></figure>
+              <figure><img src="298a2f763075f0.jpg" alt="灰白猫在转身中收拢前爪"><figcaption>02:54.4 · 弯身收爪</figcaption></figure>
+              <figure><img src="8428d134aaa870.jpg" alt="灰白猫仰面露出胸腹"><figcaption>02:57.9 · 仰面收尾</figcaption></figure>
+            </div>
+            <details>
+              <summary>查看完整 9 张参考图</summary>
+              <div class="refs">
+                <figure><img src="33a7d25b23b25a.jpg" alt="水面侧身"><figcaption>02:43.0 · 水面侧身</figcaption></figure>
+                <figure><img src="d8a1ed7160fcdc.jpg" alt="近侧低头"><figcaption>02:44.2 · 近侧低头</figcaption></figure>
+                <figure><img src="50e3c1bf12046c.jpg" alt="侧俯拍湿背"><figcaption>02:47.1 · 侧俯拍湿背</figcaption></figure>
+                <figure><img src="f46f9747898107.jpg" alt="身体斜起转背"><figcaption>02:50.5 · 身体斜起转背</figcaption></figure>
+                <figure><img src="4f33a36f55814a.jpg" alt="托起离水"><figcaption>02:51.1 · 托起离水</figcaption></figure>
+                <figure><img src="6d2840d444ffe0.jpg" alt="背侧转头"><figcaption>02:53.0 · 背侧转头</figcaption></figure>
+                <figure><img src="298a2f763075f0.jpg" alt="弯身收爪"><figcaption>02:54.4 · 弯身收爪</figcaption></figure>
+                <figure><img src="ac239a84eb4617.jpg" alt="仰脸露胸腹"><figcaption>02:55.3 · 仰脸露胸腹</figcaption></figure>
+                <figure><img src="8428d134aaa870.jpg" alt="仰面收尾"><figcaption>02:57.9 · 仰面收尾</figcaption></figure>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="message from-user" data-capture="05-十五秒对照">
+          <div class="sender">小松<span class="mark" aria-hidden="true">松</span></div>
+          <div class="bubble">图确认后再接视频。把 02:43 到 02:58 做全，转身和最后仰面别漏。让我直接看换前换后。</div>
+        </div>
+        <div class="message from-workbench">
+          <div class="sender"><span class="mark" aria-hidden="true">台</span>宠业内容工作台</div>
+          <article class="answer">
+            <p class="lead">12.03 秒对照。左边是金渐层原片，右边是你选定的灰白猫试片。</p>
+            <p>对照时从水面侧摆看到托起转背，再看弯身接仰面。重点核同一个时点的猫、手和水面，以及中段的换姿势有没有跳过。右边用的是你选定的即梦网页版成片。</p>
+            <div class="video-slot" id="video-slot">
+              <video id="comparison" controls muted playsinline preload="metadata"
+                aria-label="02:43–02:58 洗猫原片与灰白猫试片的左右对照"
+                poster="4fc418e52516b0.jpg"
+                src="f6d8e245d766ad.mp4"></video>
+            </div>
+            <p class="source"><a href="f6d8e245d766ad.mp4">打开对照视频</a></p>
+          </article>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="video-stage" id="video-stage" aria-label="全窗播放换猫对照">
+  <button type="button" id="close-video" autofocus>退出大画面 ×</button>
+</dialog>
+<script>
+const embedded = window.parent !== window && new URLSearchParams(location.search).has("embedded");
+document.documentElement.classList.toggle("embedded", embedded);
+
+const video = document.getElementById("comparison");
+const slot = document.getElementById("video-slot");
+const stage = document.getElementById("video-stage");
+
+function closeVideo() {
+  if (!stage.open) return;
+  video.pause();
+  slot.append(video);
+  stage.close();
+  video.focus({ preventScroll: true });
+}
+
+video.addEventListener("play", () => {
+  if (stage.open) return;
+  if (stage.moveBefore) stage.moveBefore(video, null);
+  else stage.append(video);
+  stage.showModal();
+});
+document.getElementById("close-video").addEventListener("click", closeVideo);
+stage.addEventListener("cancel", event => {
+  event.preventDefault();
+  closeVideo();
+});
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || event.repeat) return;
+  if (stage.open) {
+    event.preventDefault();
+    closeVideo();
+  } else if (embedded) {
+    event.preventDefault();
+    window.parent.postMessage("wash-cat-workbench-close", "*");
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 宠物短剧｜免费教程与制作流程</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f6f0;
+      --ink: #1d3027;
+      --muted: #4d6358;
+      --accent: #195943;
+      --line: #d4dfd4;
+      --panel: #fffefb;
+      --tint: #e8f1e7;
+      font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-size: 17px; line-height: 1.72; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid #187053; outline-offset: 4px; border-radius: 3px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    header { color: #fafff8; background: #173f32; padding: 50px 0 42px; }
+    .crumb { color: #d0e7d6; font-size: .91rem; margin: 0 0 10px; }
+    h1 { font-size: clamp(2.05rem, 4.2vw, 3.45rem); line-height: 1.14; letter-spacing: -.045em; margin: 0 0 16px; }
+    .intro { margin: 0; color: #eef6ed; max-width: 720px; }
+    .layout { display: grid; grid-template-columns: minmax(180px, 230px) minmax(0, 1fr); gap: 36px; padding-block: 30px 52px; }
+    nav { position: sticky; top: 24px; align-self: start; }
+    nav h2 { font-size: 1rem; margin: 0 0 9px; }
+    nav ol { list-style: none; padding: 0; margin: 0; }
+    nav a { display: block; padding: 7px 10px 7px 12px; border-left: 2px solid var(--line); text-decoration: none; font-size: .96rem; }
+    nav a:hover, nav a:focus-visible { border-left-color: var(--accent); background: var(--tint); }
+    main { min-width: 0; }
+    .brief { background: var(--tint); border-left: 4px solid #498066; padding: 13px 18px; margin: 0 0 20px; }
+    section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 18px; padding: 22px 25px; }
+    section:target { border-color: #4a8669; }
+    section h2 { margin: 0 0 10px; font-size: 1.46rem; line-height: 1.3; }
+    section p { margin: 10px 0; }
+    section p:last-child { margin-bottom: 0; }
+    .result { background: var(--tint); padding: 7px 12px; border-radius: 6px; }
+    .source { color: var(--muted); font-size: .91rem; }
+    ul { margin: 10px 0; padding-left: 1.35em; }
+    li + li { margin-top: 4px; }
+    nav li + li { margin: 0; }
+    .small { font-size: .91rem; color: var(--muted); }
+    #attach code { display: block; white-space: normal; overflow-wrap: anywhere; font-size: .86rem; margin-top: 8px; }
+    @media (max-width: 740px) {
+      body { font-size: 16px; }
+      header { padding: 48px 0 28px; }
+      .wrap { padding-inline: 16px; }
+      .layout { grid-template-columns: 1fr; gap: 16px; padding-top: 16px; }
+      nav { position: static; }
+      nav ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      section { padding: 17px; }
+    }
+    @media print {
+      header { background: white; color: var(--ink); padding: 0 0 14px; }
+      .crumb, .intro { color: var(--ink); }
+      nav, #attach { display: none; }
+      .layout { display: block; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="crumb">宠物带货 / 宠物博主型 / AI 宠物 IP</p>
+      <h1>一条 AI 宠物短剧怎么做</h1>
+      <p class="intro">先有完整的小故事，再把固定角色、每个镜头和声音做出来。直播可以沿这六步讲，单猫打工 Vlog 和双猫日常都适用。</p>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <nav aria-label="流程目录">
+      <h2>流程目录</h2>
+      <ol>
+        <li><a href="#script">1. 拆结构，写剧本</a></li>
+        <li><a href="#character">2. 定角色和参考图</a></li>
+        <li><a href="#storyboard">3. 剧本拆成分镜</a></li>
+        <li><a href="#generate">4. 分段生成和返工</a></li>
+        <li><a href="#sound">5. 做声音和台词</a></li>
+        <li><a href="#edit">6. 剪辑和验收</a></li>
+        <li><a href="#sources">免费教程入口</a></li>
+      </ol>
+    </nav>
+    <main>
+      <p class="brief"><strong>教程可免费查看。</strong> 即梦和其他工具的生成额度另看账号。这页整理公开的方法和软件说明，供直播讲流程。</p>
+
+      <section id="script" aria-labelledby="script-title">
+        <h2 id="script-title">1. 拆结构，写剧本</h2>
+        <p>看对标时，按顺序记下主角想要什么、哪件事打断了它、它怎么应对、最后有什么结果。记下哪些信息是动作交代的，哪些必须有一句台词。</p>
+        <p>给自己的角色写一份独立剧本。每一段列出出场角色、做的事、谁说哪句话。片长按故事决定。只拍一个生活动作，十几秒也能成立。要讲清铺垫、对话和结果，给每一段留够时间。</p>
+        <p class="result"><strong>保存</strong>　完整剧本，包含行动、台词和结尾。</p>
+        <p class="source"><a href="https://www.physixfrontier.com/cn/creator-work.html?id=link-122">单猫 Vlog 图文流程</a> · <a href="https://xitter.gq/viest_w/article/2118972048709910622">viest 双角色结构与对白</a></p>
+      </section>
+
+      <section id="character" aria-labelledby="character-title">
+        <h2 id="character-title">2. 定角色和参考图</h2>
+        <p>每个角色先定品种、毛纹、体型和一件能认出的配饰。留正面与侧面或斜侧面，后面所有镜头都沿用同一套图。双角色从定妆开始就让观众一眼分清谁是谁。</p>
+        <p>常回到同一个房间的戏，另存一张场景图，固定光从哪边来、桌上有什么。即梦短剧工作室的画布可以把角色图和场景图作为独立节点，供后面的镜头引用。</p>
+        <p class="result"><strong>保存</strong>　角色卡、角度参考图、常用场景图。</p>
+        <p class="source"><a href="https://jimeng.jianying.com/tutorials/drama-studio/canvas">即梦短剧画布手册</a> · <a href="https://vibepaper.io/articles/ai-pet-video-cat-story-series">双猫固定毛纹与逐镜静帧示例</a></p>
+      </section>
+
+      <section id="storyboard" aria-labelledby="storyboard-title">
+        <h2 id="storyboard-title">3. 剧本拆成分镜</h2>
+        <p>给每一镜编号。镜头表写清画面看什么、角色做什么、有哪句台词或哪一声、画面从什么状态开始、到什么状态结束。先出关键图，再看前后能不能接。</p>
+        <p>相邻镜头要接同一个动作时，核对角色位置、视线和道具状态。一个动作本身够看，就给它一镜。关键表情或道具需要让观众看清，可以单独用近景。</p>
+        <p class="result"><strong>保存</strong>　同一支片子的分镜表和每镜参考图。</p>
+        <p class="source"><a href="https://www.physixfrontier.com/cn/creator-work.html?id=link-122">四段分镜到成片</a> · <a href="https://jimeng.jianying.com/tutorials/drama-studio/product-manual">即梦短剧工作室分镜手册</a></p>
+      </section>
+
+      <section id="generate" aria-labelledby="generate-title">
+        <h2 id="generate-title">4. 分段生成和返工</h2>
+        <p>可以在画布里把角色、场景、镜头图接到各自的视频节点。先只试最难的一镜。每段给一个主要动作，写清参考图和目标。生成后先看脸、毛色、爪子和道具，再决定这一段能不能留下。</p>
+        <ul>
+          <li>猫换脸了，先改并重新引用角色图。</li>
+          <li>手脚或道具穿模，减少同一镜里同时发生的动作，再重做这一镜。</li>
+          <li>同机位连不上时，可用上一段的实际末帧做下一段首帧，再检查切点亮度和姿态。</li>
+        </ul>
+        <p class="result"><strong>保存</strong>　按镜头编号整理的片段，附有问题的镜头和修正方式。</p>
+        <p class="source"><a href="https://jimeng.jianying.com/tutorials/drama-studio/canvas">画布中的图片与视频节点</a> · <a href="https://xitter.gq/viest_w/article/2118972048709910622">作者记录的接镜和返工</a></p>
+      </section>
+
+      <section id="sound" aria-labelledby="sound-title">
+        <h2 id="sound-title">5. 做声音和台词</h2>
+        <p>需要什么就写清楚。比如门铃要在猫回头前响，或者某一句话由画外角色说。即梦 Seedance 2.5 支持同时生成画面、声音和对白，出片后听一遍发音、说话者和音效时点。</p>
+        <p>如果同一只猫在不同镜头里换了嗓音，用固定音色补对白。替换台词时对齐张嘴的时间，把同一间房的环境声铺过切点。两只猫对话可以一镜只让一只开口，或把另一只放在画外。</p>
+        <p class="result"><strong>保存</strong>　试听通过的对白和音效，能分开保留时也保存独立音轨。</p>
+        <p class="source"><a href="https://jimeng.jianying.com/tools/seedance-2-5">Seedance 2.5 音画同出说明</a> · <a href="https://xitter.gq/viest_w/article/2118972048709910622">双角色分开配音示例</a></p>
+      </section>
+
+      <section id="edit" aria-labelledby="edit-title">
+        <h2 id="edit-title">6. 剪辑和验收</h2>
+        <p>把通过的镜头按剧本顺序接进剪映，裁掉多余停顿和坏帧。对话定了再加字幕。成片开声音从头看一遍，确认观众能看懂起因和结尾、认得出同一只宠物，声音也贴着动作。</p>
+        <p>直播时从完整剧本里任选一段，给观众看它对应的角色图、分镜和生成结果。有修过的一镜，就把出错处和修好后的同一段并排。</p>
+        <p class="result"><strong>保存</strong>　时间线、字幕、声音与导出的竖屏 MP4。</p>
+        <p class="source"><a href="https://www.physixfrontier.com/cn/creator-work.html?id=link-122">图文教程的剪映拼接与检查</a></p>
+      </section>
+
+      <section id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">免费教程入口</h2>
+        <ul>
+          <li><a href="https://www.physixfrontier.com/cn/creator-work.html?id=link-122">物界前沿整理版</a> · 单猫打工路线，用豆包拆分镜，Seedream 出图，Seedance 生成镜头，最后用剪映。原帖演示和整理者补写的步骤在文内有标注。<a href="https://www.xiaohongshu.com/explore/6a883afd000000002901a655">阿喵聊 AI 原帖</a></li>
+          <li><a href="https://x.com/viest_w/article/2118972048709910622">viest 双猫短剧原文</a> · 逐镜、对白和返工记录。<a href="https://xitter.gq/viest_w/article/2118972048709910622">公开镜像</a>此前可读，本轮刷新超时。现场需要看双猫分镜时，可打开<a href="https://vibepaper.io/articles/ai-pet-video-cat-story-series">VibePaper 的公开图例</a>。</li>
+          <li><a href="https://jimeng.jianying.com/tutorials/drama-studio/canvas">即梦官方短剧画布手册</a> · 查节点、连线和多轨编辑。<a href="https://jimeng.jianying.com/ai-tool/home/?createTab=canvas">即梦画布入口</a></li>
+        </ul>
+        <p class="small">公开教程支持阅读和学习。直播课件用自写文字、自做截图与素材。分发原作者的课程、图或工程前，核对书面授权。完整采购核查留在。</p>
+      </section>
+
+      <section id="attach" aria-labelledby="attach-title">
+        <h2 id="attach-title">私人导图接入位置</h2>
+        <p>已接到「宠物带货 → 宠物博主型 → AI 宠物 IP → 云咪的工作日 Vlog」原帖下的「＋ 工作台演示」。</p>
+        <p class="small">从私人导图 HTML 读取本页的相对路径</p>
+        <code>../../07-内部工具/宠业内容工作台/第二轮直播-私人/AI宠物IP免费教程.html</code>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

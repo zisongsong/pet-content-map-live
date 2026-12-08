@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /pet-content-map-live/
